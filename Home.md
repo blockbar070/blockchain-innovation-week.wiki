@@ -16,7 +16,7 @@ In the post there are a few fields you have to fill in:
 
 - **Tags**: Make sure you add some tags like 'lecture' or 'friday', so the item is easy to find
 
-![img](https://i.imgur.com/cvyZcYJ.png)
+![img](https://i.imgur.com/T6U1qXi.png)
 
 - **Featured image**: The featured image appears on the details page, in the left column
 
