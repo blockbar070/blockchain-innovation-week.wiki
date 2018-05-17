@@ -10,7 +10,7 @@ In the post there are a few fields you have to fill in:
 
 - **Title**: This appears in the [program overview](https://www.blockbar.nl/biw/) and on the details page
 - **Text**: This appears on the [details page](https://www.blockbar.nl/biw/lineup/lineup/workshop-doing-smart-contracts-with-ethereum)
-- **Category**: Make sure the Program category is checked
+- **Category**: Make sure the 'Program' category is checked
 
 ![img](https://i.imgur.com/cvyZcYJ.png)
 
